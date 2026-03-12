@@ -1,0 +1,15 @@
+meme_dict = {
+            "CRINGE": "Algo excepcionalmente raro o embarazoso",
+            "LOL": "Una respuesta común a algo gracioso",
+            "XD" : "respueta graciosa",
+            "TROLLFACE" : "alguien que te ase bromas pesadas con cara de asesino",
+            "UNINSTA" : "cuando usas instagram",
+            "UNBLOX" : "pregunta para jugar al roblox",
+            }
+word = input("Escribe una palabra que no entiendas:").upper()
+if word in meme_dict.keys():
+    # ¿Qué debemos hacer si se encuentra la palabra?
+    print("el significado es",meme_dict[word])
+else:
+    print("pacman se comio la palabra y no existe")
+    # ¿Qué hacer si no se encuentra la palabra?
